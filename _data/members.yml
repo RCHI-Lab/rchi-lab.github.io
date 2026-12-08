@@ -128,10 +128,10 @@
           image: ../images/members/eva-li.jpg
           website: http://evali.vercel.app/
           alt: I am Eva Li. I am wearing a blue shirt. 
-        - name: Nayom Kim
-          image: ../images/members/nayom-kim.jpg
+        - name: Nayon Kim
+          image: ../images/members/nayon-kim.jpg
           website: https://nayonkim.me/
-          alt: I am Nayom Kim. I am wearing a black jacket and white shirt. 
+          alt: I am Nayon Kim. I am wearing a black jacket and white shirt. 
           
 - name: Collaborators
   list: 
